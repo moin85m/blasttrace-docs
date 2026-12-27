@@ -84,9 +84,23 @@ Details and pricing: https://blasttrace.dev/#pricing
 
 ---
 
+## Try It Yourself in 10 Seconds (Free Demo App)
+
+Test BlastTrace's cross-stack contract tracing on the included [`demo-app/`](./demo-app) (6 dummy files across SQL, GraphQL, FastAPI, React, React Native, and Flutter — zero license required):
+
+```bash
+pip install --upgrade blasttrace
+git clone https://github.com/moin85m/blasttrace-docs
+blasttrace check users.balance blasttrace-docs/demo-app
+```
+
+---
+
 ## Privacy & Air-Gapped Security
 
-All indexing and contract analysis runs **100% locally in volatile RAM**. Zero source code, diffs, or telemetry leave your machine. Pro and Team licenses include **14-Day Air-Gapped Offline Mode** and one-command workstation migration (`blasttrace deactivate`).
+All indexing and contract analysis runs **locally in volatile RAM**. Zero source code, diffs, or telemetry leave your machine. Pro and Team licenses include **14-Day Air-Gapped Offline Mode** and one-command workstation migration (`blasttrace deactivate`).
+
+👉 **[Verify Zero Code Uploads Yourself (`VERIFY_PRIVACY.md`)](./VERIFY_PRIVACY.md)** — 2-minute airplane-mode, `tcpdump`, and firewall verification steps.
 
 ---
 

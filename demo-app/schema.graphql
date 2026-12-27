@@ -1,0 +1,10 @@
+# Sample GraphQL Schema (Dummy Demo App)
+type User {
+  id: ID!
+  email: String!
+  balance: Float!
+}
+
+type Query {
+  getUser(id: ID!): User
+}
